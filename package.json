@@ -1,0 +1,11 @@
+{
+  "name": "fixture-applet",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "ms": "2.1.3"
+  }
+}
